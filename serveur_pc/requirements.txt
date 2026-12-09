@@ -1,0 +1,5 @@
+faster-whisper
+edge-tts
+numpy
+# seulement si MOTEUR_IA = "claude" :
+anthropic
