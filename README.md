@@ -287,11 +287,11 @@ simulateur, en français et en anglais. Certaines parties dépendent du matérie
 |---|---|
 | Affichage, accueil, menus, lecture de livres | Utilisé sur l'appareil |
 | Wi-Fi, connexion au serveur maison | Utilisé sur l'appareil |
-| Alarmes | Se déclenchent, mais sans son pour l'instant |
-| Haut-parleur et micro | À valider (silence total signalé, cause en cours de recherche) |
-| IA en ligne (Groq), météo | À valider (une erreur 400 de la météo a été signalée) |
-| Bouton du haut (lu via la puce d'alimentation), veille profonde | À valider |
-| Rotation automatique, niveau à bulle | À valider |
+| Alarmes | Se déclenchent, avec sonnerie |
+| Haut-parleur et micro | Haut-parleur OK (musique, sonnerie) ; micro OK |
+| IA en ligne (Groq), météo | OK |
+| Bouton du haut (lu via la puce d'alimentation), veille profonde | OK |
+| Rotation automatique, niveau à bulle | OK |
 | Interface anglaise, jeux, tutoriel, applications ajoutées en 4.x et 5.0 | Vérifiés au simulateur |
 | Lecture MP3 | Nécessite `minimp3.h` |
 
