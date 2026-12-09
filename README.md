@@ -164,7 +164,7 @@ La carte n'a pas de magnétomètre : une boussole n'est donc pas possible sans m
 ### Boîtier imprimé en 3D
 
 <!-- À COMPLÉTER : nom, auteur et lien du modèle 3D utilisé -->
-Le boîtier utilisé pour ce projet est un modèle imprimé en 3D : **lien à venir**.
+Le boîtier utilisé pour ce projet est un modèle imprimé en 3D : **(https://makerworld.com/fr/models/3180226-folloup#profileId-3596844)**.
 
 ---
 
