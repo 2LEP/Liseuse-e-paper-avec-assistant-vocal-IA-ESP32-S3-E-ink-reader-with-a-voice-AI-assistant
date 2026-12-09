@@ -1,0 +1,23 @@
+# Réglages personnels : mot de passe Wi-Fi et clé Groq (copier config.example.h en config.h)
+Verso/config.h
+
+# Décodeur MP3 optionnel, à télécharger séparément
+Verso/minimp3.h
+
+# Serveur maison
+serveur_pc/venv/
+serveur_pc/.venv/
+serveur_pc/modeles/
+serveur_pc/cle_api.txt
+serveur_pc/bonjour.pcm
+serveur_pc/bonjour.txt
+__pycache__/
+*.pyc
+
+# Compilation et fichiers système
+build/
+*.bin
+*.elf
+.DS_Store
+Thumbs.db
+*.zip
